@@ -1,6 +1,34 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/60ZcgHs1)
-# Lab 4 - Binary Search Tree
+🎮 How to Use
 
-Student Name: [Alina Salam]
+Download or clone the repository:
+git clone https://github.com/salama20-1/Binary-Search-Tree-Hunter.git
 
-MacID: [400511917]
+Build the project:
+
+make
+
+
+(Ensure all .cpp and .h files are in the same folder.)
+
+Run the game:
+
+./lab4
+
+
+Controls & Gameplay:
+
+W / A / S / D – Move Up, Left, Down, Right
+
+Collect treasures scattered on the board
+
+Treasures with the same prefix are merged and counted in your BST
+
+The game automatically sorts your treasures by prefix
+
+Q – Quit the game
+
+Winning Condition:
+
+A player wins when any collected treasure exceeds the WIN_SPECIAL_THRES value (default 30).
+
+🎉 Enjoy strategizing and collecting treasures efficiently!
